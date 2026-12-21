@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!-- © Carlos Javier Mejia. Todos los derechos reservados. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noai,noimageai">
+<title>Contrataciones: Carlos Javier Mejia</title>
+<style>
+html,body{margin:0;height:100%;background:#050505;color:#fff;font-family:system-ui,sans-serif}
+main{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center}
+h1{margin:0;font-weight:600;font-size:clamp(1.6rem,5vw,3.6rem);line-height:1.25;text-wrap:balance}
+a{display:block;margin-top:.3em;color:#FFCE00;text-decoration:none;font-size:1.35em;white-space:nowrap}
+a:hover,a:focus-visible{text-decoration:underline}
+main{flex-direction:column;gap:clamp(8px,3vh,28px)}
+.gato{width:min(72vw,300px,46vh);height:auto;overflow:visible;cursor:pointer;touch-action:manipulation}
+.cola{transform-origin:214px 214px;animation:cola 2.4s ease-in-out infinite alternate}
+.cuerpo{transform-origin:150px 250px;animation:respira 3.2s ease-in-out infinite}
+.oreja{transform-origin:196px 84px;animation:oreja 5s infinite}
+.parpado{transform-box:fill-box;transform-origin:center;animation:parpadeo 4.2s infinite}
+.pata{transform-origin:112px 205px;animation:saluda 6s ease-in-out infinite}
+.miau{opacity:0;transform:translateY(8px);transition:.25s}
+.gato.hola .miau{opacity:1;transform:none}
+.gato.hola .cabeza{animation:ladea .6s ease-in-out}
+.cabeza{transform-origin:150px 160px}
+@keyframes cola{from{transform:rotate(-12deg)}to{transform:rotate(16deg)}}
+@keyframes respira{50%{transform:scale(1.015,.985)}}
+@keyframes oreja{0%,88%,96%,100%{transform:none}92%{transform:rotate(9deg)}}
+@keyframes parpadeo{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
+@keyframes saluda{0%,55%,100%{transform:none}62%,76%{transform:rotate(125deg)}69%,83%{transform:rotate(100deg)}90%{transform:none}}
+@keyframes ladea{40%{transform:rotate(-9deg)}70%{transform:rotate(6deg)}}
+@media(prefers-reduced-motion:reduce){.gato *{animation:none!important}}
+</style>
+</head>
+<body>
+<main><svg class="gato" viewBox="0 0 300 270" role="img" aria-label="Un gatito que saluda">
+<path class="cola" d="M205 232C262 240 278 196 258 168c-10-15 4-30 16-20" fill="none" stroke="#FFCE00" stroke-width="20" stroke-linecap="round"/>
+<g class="cuerpo"><path d="M90 250c-8-62 14-110 60-110s68 48 60 110c-2 8-10 12-20 12h-80c-10 0-18-4-20-12z" fill="#FFCE00"/>
+<ellipse cx="150" cy="226" rx="34" ry="36" fill="#FFF4C2"/>
+<ellipse cx="180" cy="258" rx="21" ry="11" fill="#FFCE00" stroke="#050505" stroke-width="3"/></g>
+<g class="pata"><path d="M112 205v52" stroke="#050505" stroke-width="30" stroke-linecap="round"/><path d="M112 205v52" stroke="#FFCE00" stroke-width="24" stroke-linecap="round"/></g>
+<g class="cabeza">
+<path d="M88 100L84 32q0-9 8-4l48 36z" fill="#FFCE00"/><path d="M97 82l-3-34 26 22z" fill="#FF8FB8"/>
+<g class="oreja"><path d="M212 100l4-68q0-9-8-4l-48 36z" fill="#FFCE00"/><path d="M203 82l3-34-26 22z" fill="#FF8FB8"/></g>
+<ellipse cx="150" cy="115" rx="72" ry="62" fill="#FFCE00"/>
+<path d="M138 56l5 22M150 54v26M162 56l-5 22" stroke="#E0A800" stroke-width="6" stroke-linecap="round"/>
+<g class="parpado"><ellipse cx="122" cy="110" rx="17" ry="19" fill="#fff"/><circle class="pupila" cx="122" cy="112" r="10" fill="#050505"/></g>
+<g class="parpado"><ellipse cx="178" cy="110" rx="17" ry="19" fill="#fff"/><circle class="pupila" cx="178" cy="112" r="10" fill="#050505"/></g>
+<path d="M143 134h14l-7 8z" fill="#FF5C8A"/>
+<path d="M150 142q-3 12-15 8m15-8q3 12 15 8" fill="none" stroke="#050505" stroke-width="3" stroke-linecap="round"/>
+<path d="M98 132l-44-7M99 144l-42 8M202 132l44-7M201 144l42 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+</g>
+<g class="miau"><rect x="214" y="30" width="80" height="38" rx="19" fill="#fff"/><text x="254" y="55" text-anchor="middle" font-size="19" font-weight="700" fill="#050505">¡miau!</text></g>
+</svg>
+<h1>Contrataciones con Carlos Javier Mejia:<a href="tel:+529995683248">9995683248</a></h1></main>
+<script>
+(()=>{
+const g=document.querySelector('.gato'),ojos=[...g.querySelectorAll('.pupila')];
+addEventListener('pointermove',e=>ojos.forEach(o=>{
+  const r=o.parentNode.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2;
+  const d=Math.hypot(dx,dy)||1,k=Math.min(d/30,7);
+  o.style.transform='translate('+dx/d*k+'px,'+dy/d*k+'px)';
+}));
+let t;g.addEventListener('pointerdown',()=>{g.classList.add('hola');clearTimeout(t);t=setTimeout(()=>g.classList.remove('hola'),1100)});
+})();
+</script>
+</body>
+</html>
