@@ -5,63 +5,90 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow,noarchive,noai,noimageai">
-<title>Contrataciones: Carlos Javier Mejia</title>
+<meta name="theme-color" content="#0d0b1e">
+<title>Ing. Carlos Javier Mejia: desarrollo de software</title>
 <style>
-html,body{margin:0;height:100%;background:#050505;color:#fff;font-family:system-ui,sans-serif}
-main{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box;text-align:center}
-h1{margin:0;font-weight:600;font-size:clamp(1.6rem,5vw,3.6rem);line-height:1.25;text-wrap:balance}
-a{display:block;margin-top:.3em;color:#FFCE00;text-decoration:none;font-size:1.35em;white-space:nowrap}
-a:hover,a:focus-visible{text-decoration:underline}
-main{flex-direction:column;gap:clamp(8px,3vh,28px)}
-.gato{width:min(72vw,300px,46vh);height:auto;overflow:visible;cursor:pointer;touch-action:manipulation}
-.cola{transform-origin:214px 214px;animation:cola 2.4s ease-in-out infinite alternate}
-.cuerpo{transform-origin:150px 250px;animation:respira 3.2s ease-in-out infinite}
-.oreja{transform-origin:196px 84px;animation:oreja 5s infinite}
-.parpado{transform-box:fill-box;transform-origin:center;animation:parpadeo 4.2s infinite}
-.pata{transform-origin:112px 205px;animation:saluda 6s ease-in-out infinite}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3vh,26px);
+  padding:24px;text-align:center;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:radial-gradient(60% 50% at 50% 32%,#2b2463 0%,#0d0b1e 70%) #0d0b1e}
+.gato{width:min(88vw,420px,52vh);height:auto;overflow:visible;cursor:pointer;touch-action:manipulation}
+h1{font-size:clamp(1.7rem,5vw,3rem);line-height:1.15;letter-spacing:-.02em;text-wrap:balance}
+h1 small{display:block;font-size:.45em;font-weight:500;letter-spacing:0;color:#b9b3e6;margin-bottom:.6em}
+.puesto{font-size:clamp(1rem,2.6vw,1.3rem);color:#FFCE00}
+.wa{display:inline-flex;align-items:center;gap:12px;padding:15px 28px;border-radius:999px;background:#25D366;color:#06210f;
+  font-size:clamp(1.1rem,3vw,1.35rem);font-weight:700;text-decoration:none;box-shadow:0 10px 34px rgba(37,211,102,.32);transition:transform .2s,box-shadow .2s}
+.wa:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(37,211,102,.45)}
+.wa:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.wa svg{width:26px;height:26px}
+.cola{transform-origin:292px 246px;animation:cola 2.6s ease-in-out infinite alternate}
+.cabeza{transform-origin:180px 190px;animation:respira 3.4s ease-in-out infinite}
+.oreja{transform-origin:236px 84px;animation:oreja 5s infinite}
+.ojo{transform-box:fill-box;transform-origin:center;animation:parpadeo 4.4s infinite}
+.pata{animation:teclea .42s ease-in-out infinite alternate}
+.pata+.pata{animation-delay:-.42s}
+.codigo{font:700 20px ui-monospace,Consolas,monospace;opacity:0;animation:sube 4.5s linear infinite}
 .miau{opacity:0;transform:translateY(8px);transition:.25s}
-.gato.hola .miau{opacity:1;transform:none}
-.gato.hola .cabeza{animation:ladea .6s ease-in-out}
-.cabeza{transform-origin:150px 160px}
-@keyframes cola{from{transform:rotate(-12deg)}to{transform:rotate(16deg)}}
-@keyframes respira{50%{transform:scale(1.015,.985)}}
-@keyframes oreja{0%,88%,96%,100%{transform:none}92%{transform:rotate(9deg)}}
+.hola .miau{opacity:1;transform:none}
+.hola .boca{display:none}
+.abierta{display:none}
+.hola .abierta{display:block}
+@keyframes cola{from{transform:rotate(-10deg)}to{transform:rotate(14deg)}}
+@keyframes respira{50%{transform:translateY(3px)}}
+@keyframes oreja{0%,88%,96%,100%{transform:none}92%{transform:rotate(10deg)}}
 @keyframes parpadeo{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
-@keyframes saluda{0%,55%,100%{transform:none}62%,76%{transform:rotate(125deg)}69%,83%{transform:rotate(100deg)}90%{transform:none}}
-@keyframes ladea{40%{transform:rotate(-9deg)}70%{transform:rotate(6deg)}}
-@media(prefers-reduced-motion:reduce){.gato *{animation:none!important}}
+@keyframes teclea{0%,35%{transform:none}100%{transform:translateY(-9px)}}
+@keyframes sube{0%{opacity:0;transform:translateY(20px)}20%,60%{opacity:.9}100%{opacity:0;transform:translateY(-50px)}}
+@media(prefers-reduced-motion:reduce){.gato *{animation:none!important}.codigo{opacity:.7}}
 </style>
 </head>
 <body>
-<main><svg class="gato" viewBox="0 0 300 270" role="img" aria-label="Un gatito que saluda">
-<path class="cola" d="M205 232C262 240 278 196 258 168c-10-15 4-30 16-20" fill="none" stroke="#FFCE00" stroke-width="20" stroke-linecap="round"/>
-<g class="cuerpo"><path d="M90 250c-8-62 14-110 60-110s68 48 60 110c-2 8-10 12-20 12h-80c-10 0-18-4-20-12z" fill="#FFCE00"/>
-<ellipse cx="150" cy="226" rx="34" ry="36" fill="#FFF4C2"/>
-<ellipse cx="180" cy="258" rx="21" ry="11" fill="#FFCE00" stroke="#050505" stroke-width="3"/></g>
-<g class="pata"><path d="M112 205v52" stroke="#050505" stroke-width="30" stroke-linecap="round"/><path d="M112 205v52" stroke="#FFCE00" stroke-width="24" stroke-linecap="round"/></g>
+<svg class="gato" viewBox="0 0 360 300" role="img" aria-label="Un gatito programando en su laptop">
+<defs>
+  <linearGradient id="pelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC14D"/><stop offset="1" stop-color="#FF9326"/></linearGradient>
+  <linearGradient id="tapa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E9E8F5"/><stop offset="1" stop-color="#A9A6C9"/></linearGradient>
+</defs>
+<text class="codigo" x="34" y="130" fill="#23B4FE">&lt;/&gt;</text>
+<text class="codigo" x="300" y="112" fill="#FC5ED0" style="animation-delay:1.5s">{ }</text>
+<text class="codigo" x="56" y="70" fill="#FFCE00" style="animation-delay:3s">;</text>
+<ellipse cx="180" cy="284" rx="150" ry="11" fill="#000" opacity=".35"/>
+<path class="cola" d="M284 262c50 4 66-34 48-66-9-17 3-34 19-26" fill="none" stroke="url(#pelo)" stroke-width="22" stroke-linecap="round"/>
+<path d="M92 270c-6-70 30-110 88-110s94 40 88 110z" fill="url(#pelo)"/>
 <g class="cabeza">
-<path d="M88 100L84 32q0-9 8-4l48 36z" fill="#FFCE00"/><path d="M97 82l-3-34 26 22z" fill="#FF8FB8"/>
-<g class="oreja"><path d="M212 100l4-68q0-9-8-4l-48 36z" fill="#FFCE00"/><path d="M203 82l3-34-26 22z" fill="#FF8FB8"/></g>
-<ellipse cx="150" cy="115" rx="72" ry="62" fill="#FFCE00"/>
-<path d="M138 56l5 22M150 54v26M162 56l-5 22" stroke="#E0A800" stroke-width="6" stroke-linecap="round"/>
-<g class="parpado"><ellipse cx="122" cy="110" rx="17" ry="19" fill="#fff"/><circle class="pupila" cx="122" cy="112" r="10" fill="#050505"/></g>
-<g class="parpado"><ellipse cx="178" cy="110" rx="17" ry="19" fill="#fff"/><circle class="pupila" cx="178" cy="112" r="10" fill="#050505"/></g>
-<path d="M143 134h14l-7 8z" fill="#FF5C8A"/>
-<path d="M150 142q-3 12-15 8m15-8q3 12 15 8" fill="none" stroke="#050505" stroke-width="3" stroke-linecap="round"/>
-<path d="M98 132l-44-7M99 144l-42 8M202 132l44-7M201 144l42 8" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M100 100C92 62 96 30 106 27s36 20 56 42z" fill="url(#pelo)"/>
+  <path d="M110 80c-4-18-3-31 2-34s18 10 28 22z" fill="#FF7FA8"/>
+  <g class="oreja"><path d="M260 100c8-38 4-70-6-73s-36 20-56 42z" fill="url(#pelo)"/><path d="M250 80c4-18 3-31-2-34s-18 10-28 22z" fill="#FF7FA8"/></g>
+  <path d="M180 56c60 0 98 34 98 82 0 46-40 68-98 68s-98-22-98-68c0-48 38-82 98-82z" fill="url(#pelo)"/>
+  <path d="M164 59l5 26M180 57v32M196 59l-5 26M88 122l26 5M87 142l23 1M272 122l-26 5M273 142l-23 1" fill="none" stroke="#E0701A" stroke-width="7" stroke-linecap="round"/>
+  <ellipse cx="180" cy="164" rx="46" ry="30" fill="#FFF3DC"/>
+  <g class="ojo"><ellipse cx="139" cy="128" rx="21" ry="24" fill="#fff"/><g class="pupila"><ellipse cx="139" cy="130" rx="15" ry="18" fill="#1b1535"/><circle cx="145" cy="121" r="6" fill="#fff"/><circle cx="133" cy="139" r="2.6" fill="#fff"/></g></g>
+  <g class="ojo"><ellipse cx="221" cy="128" rx="21" ry="24" fill="#fff"/><g class="pupila"><ellipse cx="221" cy="130" rx="15" ry="18" fill="#1b1535"/><circle cx="227" cy="121" r="6" fill="#fff"/><circle cx="215" cy="139" r="2.6" fill="#fff"/></g></g>
+  <ellipse cx="113" cy="162" rx="13" ry="8" fill="#FF6F91" opacity=".5"/><ellipse cx="247" cy="162" rx="13" ry="8" fill="#FF6F91" opacity=".5"/>
+  <path d="M172 153q8-4 16 0-2 8-8 10-6-2-8-10z" fill="#E8486F"/>
+  <path class="boca" d="M180 163q-2 11-15 7m15-7q2 11 15 7" fill="none" stroke="#1b1535" stroke-width="3" stroke-linecap="round"/>
+  <path class="abierta" d="M168 169q12-6 24 0-3 17-12 17t-12-17z" fill="#7a1f3d"/>
+  <path d="M122 160l-54-10M122 171l-52 6M238 160l54-10M238 171l52 6" stroke="#fff" stroke-width="2.5" stroke-linecap="round" opacity=".85"/>
 </g>
-<g class="miau"><rect x="214" y="30" width="80" height="38" rx="19" fill="#fff"/><text x="254" y="55" text-anchor="middle" font-size="19" font-weight="700" fill="#050505">¡miau!</text></g>
+<rect x="90" y="190" width="180" height="88" rx="12" fill="url(#tapa)"/>
+<text x="180" y="246" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="34" font-weight="700" fill="#3b3470">&lt;/&gt;</text>
+<rect x="66" y="274" width="228" height="11" rx="5.5" fill="#7d79a6"/>
+<g class="pata"><ellipse cx="122" cy="192" rx="25" ry="17" fill="#FFF3DC" stroke="#E0701A" stroke-width="3"/><path d="M113 196v10M124 197v11M135 195v9" stroke="#E0701A" stroke-width="3" stroke-linecap="round"/></g>
+<g class="pata"><ellipse cx="238" cy="192" rx="25" ry="17" fill="#FFF3DC" stroke="#E0701A" stroke-width="3"/><path d="M225 195v9M236 197v11M247 196v10" stroke="#E0701A" stroke-width="3" stroke-linecap="round"/></g>
+<g class="miau"><path d="M266 34h62a20 20 0 0 1 0 40h-48l-18 12 6-17a20 20 0 0 1-2-35z" fill="#fff"/><text x="297" y="61" text-anchor="middle" font-size="19" font-weight="700" fill="#1b1535">¡miau!</text></g>
 </svg>
-<h1>Contrataciones con Carlos Javier Mejia:<a href="tel:+529995683248">9995683248</a></h1></main>
+<h1><small>Contrataciones con</small>Ing. Carlos Javier Mejia</h1>
+<p class="puesto">Ingeniero en Desarrollo de Software</p>
+<a class="wa" href="https://wa.me/529995683248?text=Hola%20Ing.%20Carlos%2C%20me%20interesa%20contratar%20sus%20servicios%20de%20desarrollo%20de%20software." target="_blank" rel="noopener" aria-label="Enviar WhatsApp al 999 568 3248">
+<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.5z"/><path d="M8.5 8c-.5 3.5 4 8 7.5 7.500l.8-1.8-2.6-1.2-1 1c-1.2-.5-2.3-1.6-2.8-2.8l1-1L10.200 7z" fill="currentColor" stroke="none"/></svg>
+999 568 3248</a>
 <script>
-(()=>{
-const g=document.querySelector('.gato'),ojos=[...g.querySelectorAll('.pupila')];
-addEventListener('pointermove',e=>ojos.forEach(o=>{
-  const r=o.parentNode.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2;
-  const d=Math.hypot(dx,dy)||1,k=Math.min(d/30,7);
+(function(){
+var g=document.querySelector('.gato'),ojos=g.querySelectorAll('.pupila'),t;
+addEventListener('pointermove',function(e){ojos.forEach(function(o){
+  var r=o.parentNode.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,d=Math.hypot(dx,dy)||1,k=Math.min(d/30,6);
   o.style.transform='translate('+dx/d*k+'px,'+dy/d*k+'px)';
-}));
-let t;g.addEventListener('pointerdown',()=>{g.classList.add('hola');clearTimeout(t);t=setTimeout(()=>g.classList.remove('hola'),1100)});
+})});
+g.addEventListener('pointerdown',function(){g.classList.add('hola');clearTimeout(t);t=setTimeout(function(){g.classList.remove('hola')},1300)});
 })();
 </script>
 </body>
