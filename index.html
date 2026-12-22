@@ -1,187 +1,260 @@
 <!DOCTYPE html>
-<!-- © Carlos Javier Mejia. Todos los derechos reservados. -->
-<html lang="es">
+<html lang="es" data-home="1">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow,noarchive,noai,noimageai">
-<meta name="theme-color" content="#0b0920">
-<title>Ing. Carlos Javier Mejia: desarrollo de software</title>
-<meta name="description" content="Ingeniero en Desarrollo de Software. Contrataciones por WhatsApp: 999 568 3248.">
-<meta property="og:title" content="Ing. Carlos Javier Mejia">
-<meta property="og:description" content="Ingeniero en Desarrollo de Software. Contrataciones por WhatsApp: 999 568 3248.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%B1%3C/text%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&display=swap" rel="stylesheet">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%}
-body{overflow-x:hidden;color:#fff;font-family:'Bricolage Grotesque',system-ui,sans-serif;text-align:center;
-  background:radial-gradient(70% 55% at 50% 30%,#352b7a 0%,#171240 45%,#0b0920 100%) fixed #0b0920}
-#cielo{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
-main{position:relative;min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
-.escena{width:min(94vw,560px,68vh);height:auto;overflow:visible;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
-@supports(height:1svh){.escena{width:min(94vw,560px,68svh)}}
-.datos{display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.8vh,18px);margin-top:clamp(6px,1.6vh,18px)}
-h1{font-weight:800;font-size:clamp(2rem,min(7vw,7.4vh),4.6rem);line-height:1.02;letter-spacing:-.03em;text-wrap:balance;max-width:16ch}
-@media(min-width:760px){h1{max-width:none}}
-h1 span{display:inline-block;animation:entra .8s cubic-bezier(.2,1.6,.4,1) both}
-h1 .ing{color:#FFCE00}
-.puesto{font-size:clamp(1rem,min(3.8vw,2.6vh),1.5rem);font-weight:500;color:#cfc9ff}
-.terminal{font-family:ui-monospace,Consolas,monospace;font-size:clamp(.82rem,3.4vw,1rem);padding:9px 16px;border-radius:10px;
-  background:rgba(5,4,18,.6);border:1px solid rgba(255,255,255,.14);min-width:min(86vw,330px);text-align:left;white-space:nowrap}
-.terminal b{color:#5dffa9;margin-right:8px}
-.terminal i{display:inline-block;width:.55em;height:1.05em;vertical-align:-.18em;background:#FFCE00;margin-left:2px;animation:cursor 1s steps(1) infinite}
-.wa{display:inline-flex;align-items:center;gap:14px;padding:13px 30px 13px 24px;border-radius:999px;background:#25D366;color:#05210f;text-decoration:none;text-align:left;
-  box-shadow:0 12px 40px rgba(37,211,102,.35);transition:transform .2s;animation:late 2.8s ease-out infinite}
-.wa:hover{transform:translateY(-3px) scale(1.03)}
-.wa:focus-visible{outline:3px solid #fff;outline-offset:4px}
-.wa svg{width:36px;height:36px;flex:none}
-.wa small{display:block;font-size:.86rem;font-weight:500}
-.wa strong{display:block;font-size:clamp(1.3rem,5.4vw,1.65rem);font-weight:800;line-height:1.1;white-space:nowrap}
-.cola{transform-origin:392px 312px;animation:cola 2.6s ease-in-out infinite alternate}
-.cabeza{transform-origin:260px 240px;animation:respira 3.4s ease-in-out infinite}
-.oreja{transform-origin:316px 134px;animation:oreja 5s infinite}
-.ojo{transform-box:fill-box;transform-origin:center;animation:parpadeo 4.4s infinite}
-.pata{animation:teclea .36s ease-in-out infinite alternate}
-.pata+.pata{animation-delay:-.36s}
-.vapor{stroke-dasharray:14 16;animation:vapor 1.8s linear infinite}
-.codigo{font:700 24px ui-monospace,Consolas,monospace;opacity:0;animation:sube 5s linear infinite}
-.brillo{animation:brillo 3s ease-in-out infinite alternate}
-.miau{opacity:0;transform-origin:380px 110px;transform:scale(.4);transition:opacity .2s,transform .35s cubic-bezier(.2,1.8,.4,1)}
-.hola .miau{opacity:1;transform:none}
-.hola .boca,.hola .ojo,.feliz,.abierta{display:none}
-.hola .feliz,.hola .abierta{display:block}
-.corazon{position:fixed;pointer-events:none;font-size:26px;animation:vuela 1.1s ease-out forwards}
-@keyframes entra{from{opacity:0;transform:translateY(30px) rotate(6deg)}}
-@keyframes cursor{50%{opacity:0}}
-@keyframes late{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6),0 12px 40px rgba(37,211,102,.35)}60%,100%{box-shadow:0 0 0 18px rgba(37,211,102,0),0 12px 40px rgba(37,211,102,.35)}}
-@keyframes cola{from{transform:rotate(-11deg)}to{transform:rotate(15deg)}}
-@keyframes respira{50%{transform:translateY(4px)}}
-@keyframes oreja{0%,88%,96%,100%{transform:none}92%{transform:rotate(11deg)}}
-@keyframes parpadeo{0%,92%,100%{transform:scaleY(1)}96%{transform:scaleY(.08)}}
-@keyframes teclea{0%,35%{transform:none}100%{transform:translateY(-11px)}}
-@keyframes vapor{to{stroke-dashoffset:60}}
-@keyframes sube{0%{opacity:0;transform:translateY(26px)}20%,60%{opacity:1}100%{opacity:0;transform:translateY(-60px)}}
-@keyframes brillo{from{opacity:.25}to{opacity:.55}}
-@keyframes vuela{to{opacity:0;transform:translate(var(--x),var(--y)) scale(1.5) rotate(var(--r))}}
-/* celular acostado: gato a un lado, datos al otro */
-@media(orientation:landscape) and (max-height:540px){
-  main{flex-direction:row;gap:2vw}
-  .escena{width:min(46vw,118vh)}
-  .datos{width:48vw;margin:0}
-  h1{font-size:clamp(1.5rem,9vh,2.6rem)}
-  .terminal{min-width:0;width:100%;max-width:330px}
-  .wa{padding:9px 22px 9px 18px}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}.codigo{opacity:.8}}
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Impulso Universitario A.C.</title>
+<meta name="description" content="Becas integrales para jóvenes universitarios de Yucatán desde 1999: apoyo económico, formación humana, acompañamiento y vinculación laboral.">
+<meta name="theme-color" content="#050505"><meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_MX">
+<meta property="og:title" content="Impulso Universitario A.C."><meta property="og:description" content="Becas integrales para jóvenes universitarios de Yucatán desde 1999: apoyo económico, formación humana, acompañamiento y vinculación laboral."><meta property="og:image" content="assets/img/hero.jpg">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="192x192" href="assets/img/marca/icon-192.jpg"><link rel="apple-touch-icon" href="assets/img/marca/icon-270.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css"><link rel="stylesheet" href="assets/css/home.css"><link rel="stylesheet" href="assets/css/pro.css">
+<script>(function(d){var h=d.documentElement;h.classList.add('js');var seen=false;try{seen=sessionStorage.getItem('iu_seen')==='1'}catch(e){}if(!h.hasAttribute('data-home')||seen)h.classList.add('cover');setTimeout(function(){h.classList.remove('cover')},4500)})(document)</script>
 </head>
-<body>
-<canvas id="cielo" aria-hidden="true"></canvas>
-<main>
-<svg class="escena" viewBox="0 0 520 420" role="img" aria-label="Un gatito programando de noche en su laptop">
-<defs>
-  <linearGradient id="pelo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC857"/><stop offset="1" stop-color="#FF8F22"/></linearGradient>
-  <linearGradient id="tapa" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F1F0FB"/><stop offset="1" stop-color="#9F9BC6"/></linearGradient>
-  <radialGradient id="luz"><stop offset="0" stop-color="#7fd8ff"/><stop offset="1" stop-color="#7fd8ff" stop-opacity="0"/></radialGradient>
-</defs>
-<circle cx="260" cy="200" r="168" fill="#fff" opacity=".045"/>
-<path d="M436 62a34 34 0 1 0 30 50 28 28 0 0 1-30-50z" fill="#FFE9A8"/>
-<ellipse class="brillo" cx="260" cy="270" rx="220" ry="140" fill="url(#luz)"/>
-<text class="codigo" x="70" y="200" fill="#4fd1ff">&lt;/&gt;</text>
-<text class="codigo" x="420" y="190" fill="#ff7ad9" style="animation-delay:1.2s">{ }</text>
-<text class="codigo" x="108" y="112" fill="#FFCE00" style="animation-delay:2.4s">( );</text>
-<text class="codigo" x="398" y="262" fill="#5dffa9" style="animation-delay:3.6s">=&gt;</text>
-<path class="cola" d="M382 336c62 4 82-42 60-82-11-21 4-42 24-32" fill="none" stroke="url(#pelo)" stroke-width="28" stroke-linecap="round"/>
-<path d="M150 366c-8-90 38-140 110-140s118 50 110 140z" fill="url(#pelo)"/>
-<g class="cabeza">
-  <path d="M160 154c-10-48-5-88 8-92s46 25 70 52z" fill="url(#pelo)"/>
-  <path d="M173 129c-5-23-4-39 2-43s23 12 36 28z" fill="#FF7FA8"/>
-  <g class="oreja"><path d="M360 154c10-48 5-88-8-92s-46 25-70 52z" fill="url(#pelo)"/><path d="M347 129c5-23 4-39-2-43s-23 12-36 28z" fill="#FF7FA8"/></g>
-  <path d="M260 98c76 0 123 43 123 103 0 58-50 86-123 86s-123-28-123-86c0-60 47-103 123-103z" fill="url(#pelo)"/>
-  <path d="M240 102l6 32M260 99v40M280 102l-6 32M143 182l33 6M142 208l29 1M377 182l-33 6M378 208l-29 1" fill="none" stroke="#E0701A" stroke-width="9" stroke-linecap="round"/>
-  <ellipse cx="260" cy="234" rx="58" ry="38" fill="#FFF3DC"/>
-  <g class="ojo"><ellipse cx="209" cy="189" rx="27" ry="31" fill="#fff"/><g class="pupila"><ellipse cx="209" cy="192" rx="19" ry="23" fill="#1b1535"/><circle cx="217" cy="180" r="8" fill="#fff"/><circle cx="201" cy="203" r="3.5" fill="#fff"/></g></g>
-  <g class="ojo"><ellipse cx="311" cy="189" rx="27" ry="31" fill="#fff"/><g class="pupila"><ellipse cx="311" cy="192" rx="19" ry="23" fill="#1b1535"/><circle cx="319" cy="180" r="8" fill="#fff"/><circle cx="303" cy="203" r="3.5" fill="#fff"/></g></g>
-  <path class="feliz" d="M188 196q21-28 42 0M290 196q21-28 42 0" fill="none" stroke="#1b1535" stroke-width="7" stroke-linecap="round"/>
-  <ellipse cx="175" cy="232" rx="17" ry="10" fill="#FF6F91" opacity=".5"/><ellipse cx="345" cy="232" rx="17" ry="10" fill="#FF6F91" opacity=".5"/>
-  <path d="M250 220q10-5 20 0-2 10-10 13-8-3-10-13z" fill="#E8486F"/>
-  <path class="boca" d="M260 233q-3 14-19 9m19-9q3 14 19 9" fill="none" stroke="#1b1535" stroke-width="3.5" stroke-linecap="round"/>
-  <path class="abierta" d="M245 240q15-8 30 0-4 21-15 21t-15-21z" fill="#7a1f3d"/>
-  <path d="M187 229l-68-12M187 243l-65 8M333 229l68-12M333 243l65 8" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/>
-  <path d="M146 176C148 62 372 62 374 176" fill="none" stroke="#3b3470" stroke-width="13" stroke-linecap="round"/>
-  <rect x="128" y="160" width="32" height="56" rx="15" fill="#5b4fd0"/><rect x="360" y="160" width="32" height="56" rx="15" fill="#5b4fd0"/>
-</g>
-<rect x="146" y="270" width="228" height="104" rx="15" fill="url(#tapa)"/>
-<text x="260" y="336" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="42" font-weight="700" fill="#3b3470">&lt;/&gt;</text>
-<rect x="36" y="372" width="448" height="17" rx="8.5" fill="#6a4a8f"/>
-<rect x="118" y="367" width="284" height="10" rx="5" fill="#7d79a6"/>
-<g class="pata"><ellipse cx="185" cy="272" rx="31" ry="21" fill="#FFF3DC" stroke="#E0701A" stroke-width="3.5"/><path d="M174 278v12M187 279v13M200 277v11" stroke="#E0701A" stroke-width="3.5" stroke-linecap="round"/></g>
-<g class="pata"><ellipse cx="335" cy="272" rx="31" ry="21" fill="#FFF3DC" stroke="#E0701A" stroke-width="3.5"/><path d="M320 277v11M333 279v13M346 278v12" stroke="#E0701A" stroke-width="3.5" stroke-linecap="round"/></g>
-<g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".6"><path class="vapor" d="M75 310q-10-13 0-26t0-26"/><path class="vapor" d="M96 310q-10-13 0-26t0-26"/></g>
-<path d="M112 332h9a14 14 0 0 1 0 28h-9" fill="none" stroke="#ff5c7a" stroke-width="8"/>
-<path d="M58 320h56v38a14 14 0 0 1-14 14H72a14 14 0 0 1-14-14z" fill="#ff5c7a"/>
-<g fill="#35c28a"><path d="M440 342c-30-8-34-40-30-52 22 6 34 26 30 52z"/><path d="M444 342c-8-34 8-58 20-66 10 22 2 52-20 66z"/><path d="M446 344c6-22 24-32 38-32-2 20-16 32-38 32z"/></g>
-<path d="M420 340h48l-7 32h-34z" fill="#e9894f"/>
-<g class="miau"><path d="M356 58h96a27 27 0 0 1 0 54h-68l-30 19 9-25a27 27 0 0 1-7-48z" fill="#fff"/><text x="402" y="93" text-anchor="middle" font-size="27" font-weight="800" fill="#1b1535">¡miau!</text></g>
-</svg>
-<div class="datos">
-  <h1 aria-label="Ing. Carlos Javier Mejia"><span class="ing">Ing.</span> <span style="animation-delay:.1s">Carlos</span> <span style="animation-delay:.2s">Javier</span> <span style="animation-delay:.3s">Mejia</span></h1>
-  <p class="puesto">Ingeniero en Desarrollo de Software</p>
-  <p class="terminal" aria-label="Desarrollo páginas web, aplicaciones y sistemas a la medida"><b>$</b><span id="tecleo">páginas web</span><i></i></p>
-  <a class="wa" href="https://wa.me/529995683248?text=Hola%20Ing.%20Carlos%2C%20me%20interesa%20contratar%20sus%20servicios%20de%20desarrollo%20de%20software." target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21l1.7-4.6A9 9 0 1 1 8 19.5z"/><path d="M8.6 7.6c-1 3.6 3.9 8.800 7.6 8l1-1.9-2.7-1.2-1 1.1c-1.300-.5-2.600-1.800-3.100-3.100l1.100-1-1.200-2.700z" fill="currentColor" stroke="none"/></svg>
-    <span><small>Contrataciones por WhatsApp</small><strong>999 568 3248</strong></span>
-  </a>
+<body data-page="home">
+<a class="skip" href="#main">Saltar al contenido</a>
+<noscript><div class="noscript-note">Este sitio funciona mejor con JavaScript activado.</div></noscript>
+<div id="curtain" aria-hidden="true"><i></i><i></i><b>Impulso Universitario</b></div>
+<div class="orb" id="orb" aria-hidden="true"></div>
+<!-- PRELOADER -->
+<div id="pre" aria-hidden="true">
+  <div class="l1">impulso universitario a.c.</div>
+  <div class="mid"><span class="num" id="pnum">000</span><span class="pc">%</span></div>
+  <div><div class="bar"><i id="pbar"></i></div>
+  <div class="l2" style="margin-top:14px"><span id="ptxt">Cargando…</span></div></div>
 </div>
-</main>
-<script>
-(function(){
-var quieto=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var g=document.querySelector('.escena'),ojos=g.querySelectorAll('.pupila'),t,ctx;
-addEventListener('pointermove',function(e){ojos.forEach(function(o){
-  var r=o.parentNode.getBoundingClientRect(),dx=e.clientX-r.left-r.width/2,dy=e.clientY-r.top-r.height/2,d=Math.hypot(dx,dy)||1,k=Math.min(d/30,8);
-  o.style.transform='translate('+dx/d*k+'px,'+dy/d*k+'px)';
-})});
-function maullido(){
-  var A=window.AudioContext||window.webkitAudioContext;if(!A)return;
-  ctx=ctx||new A();ctx.resume();
-  var n=ctx.currentTime,o=ctx.createOscillator(),f=ctx.createBiquadFilter(),v=ctx.createGain();
-  o.type='sawtooth';o.frequency.setValueAtTime(520,n);o.frequency.linearRampToValueAtTime(880,n+.14);o.frequency.exponentialRampToValueAtTime(430,n+.55);
-  f.type='bandpass';f.Q.value=4;f.frequency.setValueAtTime(900,n);f.frequency.linearRampToValueAtTime(1900,n+.18);f.frequency.linearRampToValueAtTime(800,n+.55);
-  v.gain.setValueAtTime(.0001,n);v.gain.exponentialRampToValueAtTime(.18,n+.06);v.gain.exponentialRampToValueAtTime(.0001,n+.6);
-  o.connect(f);f.connect(v);v.connect(ctx.destination);o.start(n);o.stop(n+.62);
-}
-g.addEventListener('click',function(e){
-  g.classList.add('hola');clearTimeout(t);t=setTimeout(function(){g.classList.remove('hola')},1300);
-  maullido();
-  if(quieto)return;
-  for(var i=0;i<12;i++){
-    var c=document.createElement('span');c.className='corazon';c.textContent=['💛','🧡','💜','✨'][i%4];
-    c.style.left=e.clientX-13+'px';c.style.top=e.clientY-13+'px';
-    c.style.setProperty('--x',(Math.random()*240-120)+'px');c.style.setProperty('--y',(-60-Math.random()*170)+'px');c.style.setProperty('--r',(Math.random()*80-40)+'deg');
-    document.body.appendChild(c);setTimeout(c.remove.bind(c),1150);
-  }
-});
-/* terminal que escribe */
-var frases=['páginas web','aplicaciones móviles','sistemas a la medida','tu próxima gran idea'],el=document.getElementById('tecleo'),f=0,n=frases[0].length,dir=-1;
-function teclear(){
-  n+=dir;el.textContent=frases[f].slice(0,n);
-  var espera=dir>0?75:35;
-  if(dir>0&&n===frases[f].length){dir=-1;espera=1700}
-  else if(dir<0&&n===0){dir=1;f=(f+1)%frases.length;espera=250}
-  setTimeout(teclear,espera);
-}
-if(!quieto)setTimeout(teclear,1700);
-/* estrellas */
-var cv=document.getElementById('cielo'),x=cv.getContext('2d'),W,H,E=[];
-function medir(){var p=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=W*p;cv.height=H*p;x.setTransform(p,0,0,p,0,0);
-  E=[];for(var i=0;i<Math.min(130,W*H/7000);i++)E.push({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.5+.4,f:Math.random()*6.3});pintar(0)}
-function pintar(ms){x.clearRect(0,0,W,H);x.fillStyle='#fff';E.forEach(function(s){x.globalAlpha=.25+.55*Math.abs(Math.sin(ms/900+s.f));x.beginPath();x.arc(s.x,s.y,s.r,0,6.3);x.fill()})}
-function ciclo(ms){pintar(ms);requestAnimationFrame(ciclo)}
-addEventListener('resize',medir);medir();if(!quieto)requestAnimationFrame(ciclo);
-})();
-</script>
+
+<header class="hdr" id="hdr">
+  <a class="brand" href="index.html" aria-label="Impulso Universitario A.C. — inicio"><img class="lg-l" src="assets/img/marca/logo-iu-blanco.png" alt="Impulso Universitario A.C."><img class="lg-d" src="assets/img/marca/logo-iu.png" alt=""></a>
+  <nav class="nav" aria-label="Principal"><ul><li class="has-sub"><a href="quienes-somos/nosotros.html">Quiénes somos</a><div class="sub"><a href="quienes-somos/nosotros.html">Conócenos</a><a href="quienes-somos/equipo.html">Consejo y equipo operativo</a><a href="quienes-somos/teoria-de-cambio.html">Teoría de cambio</a><a href="quienes-somos/informes.html">Informes anuales</a><a href="quienes-somos/aliados.html">Aliados</a></div></li><li class="has-sub"><a href="programa/modelo.html">Qué hacemos</a><div class="sub"><a href="programa/modelo.html">Modelo de intervención</a><a href="programa/vinculacion.html">Vinculación laboral</a><a href="programa/premio.html">Premio Pbro. Jorge Antonio Laviada Molina</a></div></li><li><a href="programa/alianza.html">Alianza</a></li><li><a href="programa/sedes.html">Sedes</a></li><li><a href="noticias/index.html">Noticias</a></li><li class="has-sub"><a href="apoyar/apoyar.html">Cómo apoyar</a><div class="sub"><a href="apoyar/apoyar.html">Formas de apoyar</a><a href="apoyar/campana-entre-amigos.html">Campaña «Entre amigos»</a></div></li><li><a class="btn-nav" href="apoyar/apoyar.html#donar">Dona</a></li></ul></nav>
+  <button class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  <span class="prog" id="prog"></span>
+</header>
+<div class="menu" id="menu" role="dialog" aria-label="Menú"><span class="g">Quiénes somos</span><a href="quienes-somos/nosotros.html">Conócenos</a><a href="quienes-somos/equipo.html">Consejo y equipo operativo</a><a href="quienes-somos/teoria-de-cambio.html">Teoría de cambio</a><a href="quienes-somos/informes.html">Informes anuales</a><a href="quienes-somos/aliados.html">Aliados</a><span class="g">Qué hacemos</span><a href="programa/modelo.html">Modelo de intervención</a><a href="programa/vinculacion.html">Vinculación laboral</a><a href="programa/premio.html">Premio Pbro. Jorge Antonio Laviada Molina</a><span class="g">Alianza</span><a href="programa/alianza.html">Alianza</a><span class="g">Sedes</span><a href="programa/sedes.html">Sedes</a><span class="g">Noticias</span><a href="noticias/index.html">Noticias</a><span class="g">Cómo apoyar</span><a href="apoyar/apoyar.html">Formas de apoyar</a><a href="apoyar/campana-entre-amigos.html">Campaña «Entre amigos»</a><span class="g">Contacto</span><a href="apoyar/apoyar.html#donar">Dona</a><a href="mailto:contacto@iu.org.mx">contacto@iu.org.mx</a></div>
+
+
+<!-- HERO -->
+<span id="main" tabindex="-1"></span>
+<section class="hero3d dark" id="inicio" data-dark>
+  <div class="stick">
+    <div class="photo-fb"></div>
+    <canvas id="gl-hero" aria-hidden="true"></canvas>
+    <div class="shade"></div>
+    <img class="logo-final" id="logo-final" src="assets/img/marca/logo-iu-blanco.png" alt="Impulso Universitario A.C.">
+    <div class="hud tl"><b>●</b> asociación civil · desde 1999</div>
+    <div class="hud tr" id="hud-ph">fase 01 / 03 · la foto</div>
+    <div class="hud bl">señal adquirida · <b>20.9765° N · 89.6228° O</b> · mérida, yucatán</div>
+    <div class="hud br">scroll <b id="hud-sc">000</b>%</div>
+    <div class="t t1">
+      <div>
+        <h1>Educación que abre <em>caminos.</em></h1>
+        <p class="lede">Otorgamos becas integrales a jóvenes universitarios de Yucatán: apoyo económico, formación humana y acompañamiento hasta que concluyen su carrera.</p>
+        <div class="btns"><a class="btn fill" href="#sumate"><span>Quiero donar</span></a><a class="btn" href="#pasos" style="color:#fff"><span>Conoce nuestra labor</span></a></div>
+      </div>
+      <div class="chips">
+        <div class="chip"><b data-n="1648">0</b><small>apoyos otorgados</small></div>
+        <div class="chip"><b data-n="1000" data-p="+">0</b><small>egresados</small></div>
+        <div class="chip"><b data-n="4">0</b><small>sedes en Yucatán</small></div>
+      </div>
+    </div>
+    <div class="t t2"><p class="eyebrow">+1,000 egresados</p><h2>Cada punto es un joven que abrió su propio camino.</h2></div>
+    <div class="t t3"><h2>Educación que abre <em>caminos.</em></h2>
+      <div class="btns"><a class="btn fill" href="#sumate"><span>Quiero donar</span></a><a class="btn" href="#pasos" style="color:#fff"><span>Conoce nuestra labor</span></a></div></div>
+  </div>
+</section>
+
+<!-- MARQUEES -->
+<div class="mq a" aria-hidden="true"><div class="tk" data-dir="-1">
+  <span>Trascendencia</span><i>+</i><span>Profesionalismo</span><i>+</i><span>Transparencia</span><i>+</i><span>Subsidiariedad</span><i>+</i>
+  <span>Trascendencia</span><i>+</i><span>Profesionalismo</span><i>+</i><span>Transparencia</span><i>+</i><span>Subsidiariedad</span><i>+</i>
+  <span>Trascendencia</span><i>+</i><span>Profesionalismo</span><i>+</i><span>Transparencia</span><i>+</i><span>Subsidiariedad</span><i>+</i>
+</div></div>
+<div class="mq b" aria-hidden="true"><div class="tk" data-dir="1">
+  <span>Mérida</span><i>+</i><span>Valladolid</span><i>+</i><span>Oxkutzcab</span><i>+</i><span>Tizimín</span><i>+</i>
+  <span>Mérida</span><i>+</i><span>Valladolid</span><i>+</i><span>Oxkutzcab</span><i>+</i><span>Tizimín</span><i>+</i>
+  <span>Mérida</span><i>+</i><span>Valladolid</span><i>+</i><span>Oxkutzcab</span><i>+</i><span>Tizimín</span><i>+</i>
+</div></div>
+
+<!-- STATS -->
+<section class="stats" aria-label="Cifras">
+  <div class="stat" style="--c:var(--amarillo)"><i></i><b data-n="1999" data-raw="1">0</b><small>Año de fundación</small><p>Desde Mérida, Yucatán.</p></div>
+  <div class="stat" style="--c:var(--azul)"><i></i><b data-n="1000" data-p="+">0</b><small>Egresados</small><p>Profesionistas agentes de cambio.</p></div>
+  <div class="stat" style="--c:var(--rosa)"><i></i><b data-n="1648">0</b><small>Apoyos otorgados</small><p>Apoyo económico mensual.</p></div>
+  <div class="stat" style="--c:var(--cian)"><i></i><b data-n="200" data-p="+">0</b><small>Voluntarios</small><p>Voluntarios, temistas e impulsores.</p></div>
+  <div class="stat" style="--c:var(--naranja)"><i></i><b data-n="80" data-p="+">0</b><small>Aliados</small><p>Universidades, empresas y fundaciones.</p></div>
+</section>
+
+<!-- NOSOTROS -->
+<section class="about" id="nosotros">
+  <div class="ph">
+    <div class="frame"><img src="assets/img/nosotros.jpg" alt="Becarias y becarios de Impulso Universitario con playeras de colores" loading="lazy" srcset="assets/img/nosotros-800.jpg 800w, assets/img/nosotros.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div>
+    <div class="spin" aria-hidden="true"><svg viewBox="0 0 150 150"><defs><path id="cp" d="M75,75 m-66,0 a66,66 0 1,1 132,0 a66,66 0 1,1 -132,0"/></defs><text><textPath href="#cp">Desde 1999 · Becas integrales · Yucatán · </textPath></text></svg><div class="core">IU</div></div>
+  </div>
+  <div class="tx">
+    <p class="eyebrow">Quiénes somos</p>
+    <h2 class="rv">Una asociación yucateca que apuesta por la educación con valores.</h2>
+    <p class="lead rv">Somos una Asociación Civil fundada en 1999 en Mérida, Yucatán. Buscamos la promoción humana, académica y profesional de estudiantes universitarios, a través del otorgamiento de becas para que realicen sus estudios profesionales.</p>
+    <div class="tabs" role="tablist"><button class="on" data-t="0" role="tab">Misión</button><button data-t="1" role="tab">Visión</button><button data-t="2" role="tab">Filosofía</button></div>
+    <div class="tabbody">
+      <p class="on">Impulsar el crecimiento personal del universitario, mediante una formación integral; habilitándolos para ser agentes de cambio y promotores del bien común.</p>
+      <p>Ser generadores de profesionistas con valores humanos y morales bien cimentados que promuevan el bienestar de México, a través de acciones concretas.</p>
+      <p>Dirigir nuestros recursos a jóvenes con posibilidades probadas de multiplicar a futuro la inversión que en ellos se haga, y que proyecten y compartan el bien recibido a favor de la sociedad.</p>
+    </div>
+    <div class="values"><div><b>Trascendencia</b></div><div><b>Profesionalismo</b></div><div><b>Transparencia</b></div><div><b>Subsidiariedad</b></div></div>
+    <div class="btns" style="margin-top:28px"><a class="btn" href="quienes-somos/nosotros.html"><span>Conoce nuestra historia y filosofía</span></a></div>
+  </div>
+</section>
+
+<!-- PASOS: scroll horizontal -->
+<section class="hs" id="pasos">
+  <div class="pin">
+    <div class="track" id="track">
+      <div class="intro">
+        <div><p class="eyebrow">Nuestra labor</p><h2 class="rv">Una beca integral acompaña al estudiante de principio a fin.</h2></div>
+        <div><p>Nuestro modelo <strong style="font-weight:600">Profesionistas Agentes de Cambio</strong> combina apoyo económico con formación y acompañamiento personalizado.</p><p class="mono" style="margin-top:18px;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.6">4 pasos</p></div>
+      </div>
+      <article class="card-s c1"><span class="n">01</span>
+        <div class="ic"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34" fill="none" stroke="#000" stroke-width="3"/><circle cx="40" cy="40" r="20" fill="#000"/><circle class="orbit" cx="40" cy="6" r="5" fill="#000"/></svg></div>
+        <div><span class="tag">Paso 01</span><h3>Apoyo económico mensual</h3><p>Durante los 12 meses del año y el tiempo que dure la carrera, según las necesidades de cada joven.</p></div></article>
+      <article class="card-s c2"><span class="n">02</span>
+        <div class="ic"><svg viewBox="0 0 80 80"><rect x="8" y="8" width="64" height="64" fill="none" stroke="#fff" stroke-width="3"/><rect class="spinsq" x="24" y="24" width="32" height="32" fill="#fff"/></svg></div>
+        <div><span class="tag">Paso 02</span><h3>Formación integral</h3><p>Talleres basados en los cuatro pilares de la UNESCO: aprender a conocer, a ser, a hacer y a vivir juntos.</p></div></article>
+      <article class="card-s c3"><span class="n">03</span>
+        <div class="ic"><svg viewBox="0 0 80 80"><path d="M40 6 L74 68 L6 68 Z" fill="none" stroke="#000" stroke-width="3"/><path class="pulse" d="M40 28 L58 60 L22 60 Z" fill="#000"/></svg></div>
+        <div><span class="tag">Paso 03</span><h3>Acompañamiento</h3><p>Tutorías en el primer año y acompañamiento psicológico para concluir la carrera con éxito.</p></div></article>
+      <article class="card-s c4"><span class="n">04</span>
+        <div class="ic"><svg viewBox="0 0 80 80"><path d="M8 40 H72 M40 8 V72" stroke="#FFCE00" stroke-width="3"/><circle class="pulse" cx="40" cy="40" r="14" fill="#FFCE00"/></svg></div>
+        <div><span class="tag">Paso 04</span><h3>Vinculación laboral</h3><p>Capacitación y una plataforma con vacantes de empleo digno para jóvenes y egresados.</p></div></article>
+      <article class="card-s res"><span class="n" style="font-size:clamp(4rem,8vw,8rem)">=</span>
+        <div class="ic"><svg viewBox="0 0 80 80"><path class="ar" d="M8 62 L28 62 L28 44 L48 44 L48 26 L72 26" fill="none" stroke="#000" stroke-width="4"/></svg></div>
+        <div><span class="tag">Resultado</span><h3>Profesionistas agentes de cambio</h3><p>Con valores y compromiso con su comunidad.</p><div class="btns" style="margin-top:20px"><a class="btn" href="programa/modelo.html"><span>Conoce el modelo</span></a></div></div></article>
+    </div>
+    <div class="bar"><i id="hbar"></i></div>
+  </div>
+</section>
+
+<!-- TERRENO -->
+<section class="terrain dark" id="camino" data-dark>
+  <div class="stick">
+    <canvas id="gl-terrain" aria-hidden="true"></canvas>
+    <div class="hud tr" id="hud-tr">paso 01 / 03</div>
+    <div class="tr-head"><p class="eyebrow y">Nuestro modelo</p><h2 class="sp">Del ruido al <em>camino.</em></h2></div>
+    <div class="caps">
+      <p class="cap on"><b>01 · EL PUNTO DE PARTIDA</b>Un joven con talento, pero sin los recursos para estudiar.</p>
+      <p class="cap"><b>02 · LA BECA INTEGRAL</b>Apoyo económico, formación integral y acompañamiento, mes a mes.</p>
+      <p class="cap"><b>03 · EL RESULTADO</b>Un profesionista agente de cambio, con valores y compromiso con su comunidad.</p>
+    </div>
+    <div class="tr-bar"><i></i></div>
+  </div>
+</section>
+
+<!-- TRAYECTORIA -->
+<section class="tl3" id="trayectoria">
+  <div class="stick">
+    <div class="L">
+      <div><p class="eyebrow">Trayectoria</p><h2>Más de dos décadas formando profesionistas en Yucatán.</h2></div>
+      <div>
+        <div class="yr" id="yr" aria-live="polite"></div>
+        <div class="desc" id="tdesc">
+          <p class="on">Fundación de Impulso Universitario y apertura de la sede Mérida.</p>
+          <p>Abre la sede Valladolid.</p>
+          <p>Abre la sede Oxkutzcab.</p>
+          <p>Abre la sede Tizimín.</p>
+          <p>25 aniversario: cena «Vidas que trascienden».</p>
+        </div>
+        <div class="dots" id="tdots"><i class="on" style="--c:var(--cian)"></i><i style="--c:var(--rosa)"></i><i style="--c:var(--rojo)"></i><i style="--c:var(--amarillo)"></i><i style="--c:var(--azul)"></i></div>
+      </div>
+    </div>
+    <div class="R" id="timgs">
+      <img class="on" src="assets/img/merida.jpg" alt="Sede Mérida" srcset="assets/img/merida-800.jpg 800w, assets/img/merida.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><img src="assets/img/valladolid.jpg" alt="Sede Valladolid" srcset="assets/img/valladolid-800.jpg 800w, assets/img/valladolid.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><img src="assets/img/oxkutzcab.jpg" alt="Sede Oxkutzcab" srcset="assets/img/oxkutzcab-800.jpg 800w, assets/img/oxkutzcab.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><img src="assets/img/tizimin.jpg" alt="Sede Tizimín" srcset="assets/img/tizimin-800.jpg 800w, assets/img/tizimin.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><img src="assets/img/n-aniv25.jpg" alt="Cena de 25 aniversario Vidas que trascienden" srcset="assets/img/n-aniv25-800.jpg 800w, assets/img/n-aniv25.jpg 1200w" sizes="(max-width:900px) 100vw, 50vw" decoding="async">
+      <span class="lbl" id="tlbl">Mérida</span>
+    </div>
+  </div>
+</section>
+
+<!-- ALIANZA -->
+<section class="alianza dark" id="alianza" data-dark>
+  <canvas class="dust" aria-hidden="true"></canvas>
+  <div class="al-grid">
+    <div class="L">
+      <p class="eyebrow">Alianza de Coinversión</p>
+      <h2 class="sp">Trabajo digno para las <em>juventudes</em> y las personas con discapacidad.</h2>
+      <p>Más de la mitad de los 31.5 millones de jóvenes de 15 a 29 años en México enfrenta barreras de empleabilidad. En Yucatán, el 56.7% de la población joven trabaja de manera informal o poco remunerada.</p>
+      <p>La Alianza llega a 21 estados del país. Impulso Universitario suma capacitación para la vida laboral y el emprendimiento, y alianzas con empresas de empleo digno que se integran a nuestra plataforma de vinculación laboral.</p>
+      <p class="src">Fuentes: ENOE 2022 · CONEVAL · INEGI 2020</p>
+      <div class="btns" style="margin-top:28px"><a class="btn fill" href="programa/alianza.html"><span>Ver proyecto</span></a></div>
+      <div class="partners"><span class="eyebrow">Instituciones aliadas</span><span>Fundación Nacional Monte de Piedad</span><span>Fundación Coppel</span><span>Fomento Social Citibanamex</span><span>Accenture</span></div>
+    </div>
+    <div class="bento">
+      <div class="bx ring"><svg class="ringsvg" viewBox="0 0 120 120"><circle class="bg" cx="60" cy="60" r="50"/><circle class="fg" id="ringfg" cx="60" cy="60" r="50" stroke-dasharray="314" stroke-dashoffset="314"/></svg>
+        <div class="ringtxt"><span class="big"><span data-n="160">0</span></span><small>de 275 jóvenes</small></div><small>jóvenes integrados al proyecto</small></div>
+      <div class="bx dots"><div class="dgrid" id="dgrid"></div><span class="big"><span data-n="21">0</span></span><small>estados con presencia de la Alianza (de 32 entidades)</small></div>
+      <div class="bx logos"><img src="assets/img/al-logos.jpg" alt="Instituciones aliadas: Accenture, Fomento Social, Fundación Coppel e Inversión Social de Fundación Monte de Piedad" loading="lazy" srcset="assets/img/al-logos-800.jpg 800w, assets/img/al-logos.jpg 1080w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div>
+      <a class="bx plat" href="programa/vinculacion.html"><img src="assets/img/al-plataforma.jpg" alt="Plataforma de vinculación laboral" loading="lazy"></a>
+      <div class="bx jov"><img src="assets/img/al-jovenes.jpg" alt="Jóvenes con trabajo digno" loading="lazy"><div><p><span class="big" style="font-size:2.4rem">56.7%</span></p><small>de los jóvenes yucatecos trabaja en la informalidad o con baja remuneración</small></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SEDES -->
+<section class="sedes" id="sedes">
+  <div class="hd"><div><p class="eyebrow">Sedes</p><h2 class="rv">Cerca de los jóvenes en cuatro municipios de Yucatán.</h2></div><div><p>Dirección, horario y contacto de cada sede.</p><a class="btn" href="programa/sedes.html" style="margin-top:16px"><span>Ver todas las sedes</span></a></div></div>
+  <div class="sacc">
+    <article class="sede open" style="--c:var(--cian)" tabindex="0"><img src="assets/img/merida.jpg" alt="Generación de la sede Mérida" loading="lazy" srcset="assets/img/merida-800.jpg 800w, assets/img/merida.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><div class="in"><span class="yr">1999</span><div><h3>Mérida</h3><div class="det"><p>Calle 62 #383 x 45 y 47, Centro</p><p>L–V 9:00–17:00 · Sáb 8:00–14:00</p><p>(999) 445-27-10 · (999) 928-47-27</p><p><a href="mailto:contacto@iu.org.mx">contacto@iu.org.mx</a></p></div></div></div></article>
+    <article class="sede" style="--c:var(--rosa)" tabindex="0"><img src="assets/img/valladolid.jpg" alt="Becarias y becarios de la sede Valladolid" loading="lazy" srcset="assets/img/valladolid-800.jpg 800w, assets/img/valladolid.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><div class="in"><span class="yr">2008</span><div><h3>Valladolid</h3><div class="det"><p>Parroquia de San Bernardino de Siena, calle 49 por 50, barrio de Sisal</p><p>L–V 9:00–15:00</p><p>985 227-66-77 · 985 107-59-67</p><p><a href="mailto:iuvalladolid@iu.org.mx">iuvalladolid@iu.org.mx</a></p></div></div></div></article>
+    <article class="sede" style="--c:var(--rojo)" tabindex="0"><img src="assets/img/oxkutzcab.jpg" alt="Becarias con hipil de la sede Oxkutzcab" loading="lazy" srcset="assets/img/oxkutzcab-800.jpg 800w, assets/img/oxkutzcab.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><div class="in"><span class="yr">2010</span><div><h3>Oxkutzcab</h3><div class="det"><p>Parroquia San Francisco de Asís, calle 50 x 51, centro</p><p>L–V 9:00–17:00 · Sáb 8:00–14:00</p><p>997 688-25-84 · 997 110-42-86</p><p><a href="mailto:iuoxkutzcab@iu.org.mx">iuoxkutzcab@iu.org.mx</a></p></div></div></div></article>
+    <article class="sede" style="--c:var(--amarillo)" tabindex="0"><img src="assets/img/tizimin.jpg" alt="Equipo del torneo por los 15 años de la sede Tizimín" loading="lazy" srcset="assets/img/tizimin-800.jpg 800w, assets/img/tizimin.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"><div class="in"><span class="yr">2011</span><div><h3>Tizimín</h3><div class="det"><p>Calle 55 No. 402A entre 50 y 52, Col. Centro</p><p>L–V 9:00–15:00</p><p>986 863-26-78 · 986 103-00-31</p><p><a href="mailto:iutizimin@iu.org.mx">iutizimin@iu.org.mx</a></p></div></div></div></article>
+  </div>
+</section>
+
+<!-- NOTICIAS -->
+<section class="news" id="noticias">
+  <div class="hd"><div><p class="eyebrow">Noticias</p><h2 class="rv">Lo más reciente</h2></div><a class="btn" href="noticias/index.html"><span>Ver todas</span></a></div>
+  <div class="ngrid">
+    <a class="feat" href="noticias/2026-12-decima-tercera-entrega-del-premio-pbro-jorge-antonio-lav.html"><div class="im"><span class="tagn">Nuevo</span><img src="assets/img/premio.jpg" alt="Galardonada con el Premio Pbro. Jorge Antonio Laviada Molina" loading="lazy" srcset="assets/img/premio-800.jpg 800w, assets/img/premio.jpg 1500w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div><time>10 dic 2026</time><h3>Décima tercera entrega del Premio Pbro. Jorge Antonio Laviada Molina</h3></a>
+    <div class="list">
+      <a class="row" href="noticias/2026-06-clausura-del-programa-de-formacion-integral-2026.html"><div class="im"><img src="assets/img/clausura.jpg" alt="" loading="lazy" srcset="assets/img/clausura-800.jpg 800w, assets/img/clausura.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div><div><time>30 jun 2026</time><h3>Clausura del Programa de Formación Integral 2026</h3></div><span class="ar">↗</span></a>
+      <a class="row" href="noticias/2026-03-15-anos-sede-tizimin.html"><div class="im"><img src="assets/img/tizimin.jpg" alt="" loading="lazy" srcset="assets/img/tizimin-800.jpg 800w, assets/img/tizimin.jpg 1600w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div><div><time>26 mar 2026</time><h3>15 años Sede Tizimín</h3></div><span class="ar">↗</span></a>
+      <a class="row" href="noticias/2025-12-entrega-del-duodecimo-premio-pbro-jorge-antonio-laviada.html"><div class="im"><img src="assets/img/n-premio25.jpg" alt="" loading="lazy" srcset="assets/img/n-premio25-800.jpg 800w, assets/img/n-premio25.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div><div><time>8 dic 2025</time><h3>Entrega del duodécimo Premio Pbro. Jorge Antonio Laviada Molina</h3></div><span class="ar">↗</span></a>
+      <a class="row" href="noticias/2025-09-15-aniversario-de-la-sede-oxkutzcab-de-impulso-universit.html"><div class="im"><img src="assets/img/oxkutzcab.jpg" alt="" loading="lazy" srcset="assets/img/oxkutzcab-800.jpg 800w, assets/img/oxkutzcab.jpg 1400w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div><div><time>25 sep 2025</time><h3>15 aniversario de la sede Oxkutzcab</h3></div><span class="ar">↗</span></a>
+      <a class="row" href="noticias/2024-03-impulso-universitario-abre-convocatoria-de-becas-2024.html"><div class="im"><img src="assets/img/n-convoca.jpg" alt="" loading="lazy" srcset="assets/img/n-convoca-800.jpg 800w, assets/img/n-convoca.jpg 1200w" sizes="(max-width:900px) 100vw, 50vw" decoding="async"></div><div><time>22 mar 2024</time><h3>Impulso Universitario abre convocatoria de becas 2024</h3></div><span class="ar">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- SUMATE -->
+<section class="join" id="sumate">
+  <div class="hd"><div><p class="eyebrow">Súmate</p><h2 class="rv">Tres formas de impulsar a un universitario.</h2></div><div><p>Cada apoyo, sea dinero, tiempo o una oportunidad laboral, acerca a un joven a concluir su carrera.</p><a class="btn" href="apoyar/apoyar.html" style="margin-top:16px"><span>Todas las formas de apoyar</span></a></div></div>
+  <a class="jc" style="--c:var(--amarillo)" href="https://wa.me/529994452710?text=%C2%A1Quiero%20ser%20Donante%21" target="_blank" rel="noopener"><div class="sq"></div><h3>Dona</h3><p>Tu donativo se convierte en apoyo económico personalizado para que un joven termine su carrera.</p><ul><li>Personas</li><li>Empresas</li></ul><span class="go">Quiero donar</span></a>
+  <a class="jc" style="--c:var(--rosa)" href="https://wa.me/529999005445?text=%C2%A1Quiero%20ser%20Voluntario%2Fa%21" target="_blank" rel="noopener"><div class="sq"></div><h3>Comparte tu tiempo</h3><p>Participa como voluntario, temista o impulsor en el Programa de Formación Integral.</p><ul><li>Voluntario</li><li>Temista</li><li>Impulsor</li></ul><span class="go">Quiero participar</span></a>
+  <a class="jc" style="--c:var(--azul)" href="https://wa.me/529999015410?text=%C2%A1Quiero%20ser%20parte%20del%20Programa%20de%20Vinculaci%C3%B3n%20Laboral%21" target="_blank" rel="noopener"><div class="sq"></div><h3>Contrata talento joven</h3><p>Encuentra perfiles para prácticas profesionales y vacantes en nuestra plataforma de vinculación laboral.</p><ul><li>Empresas</li><li>Prácticas</li><li>Vacantes</li></ul><span class="go">Ir a la plataforma</span></a>
+</section>
+
+<section class="cta dark" data-dark>
+  <canvas class="dust" aria-hidden="true"></canvas>
+  <p class="eyebrow y">Hablemos</p>
+  <h2 class="sp" data-chroma>Conoce de cerca nuestro <em>trabajo.</em></h2>
+  <div class="btns"><a class="btn fill" href="mailto:contacto@iu.org.mx"><span>Escríbenos</span></a><a class="btn" href="programa/sedes.html" style="color:#fff"><span>Ver sedes y contactos</span></a></div>
+  <p class="m">contacto@iu.org.mx · (999) 445-27-10</p>
+</section>
+
+
+<footer data-dark>
+  <div class="fgrid">
+    <div><img src="assets/img/marca/logo-iu-blanco.png" alt="Impulso Universitario A.C."><p>Promoción humana, académica y profesional de estudiantes universitarios desde 1999.</p><p class="mono small" style="margin-top:14px">Calle 62 #383 x 45 y 47, Centro, Mérida, Yucatán</p></div>
+    <div><h4>Quiénes somos</h4><ul><li><a href="quienes-somos/nosotros.html">Conócenos</a></li><li><a href="quienes-somos/equipo.html">Consejo y equipo</a></li><li><a href="quienes-somos/teoria-de-cambio.html">Teoría de cambio</a></li><li><a href="quienes-somos/informes.html">Informes anuales</a></li><li><a href="quienes-somos/aliados.html">Aliados</a></li></ul></div>
+    <div><h4>Qué hacemos</h4><ul><li><a href="programa/modelo.html">Modelo de intervención</a></li><li><a href="programa/vinculacion.html">Vinculación laboral</a></li><li><a href="programa/premio.html">Premio Laviada Molina</a></li><li><a href="programa/alianza.html">Alianza de Coinversión</a></li><li><a href="programa/sedes.html">Sedes</a></li></ul></div>
+    <div><h4>Participa</h4><ul><li><a href="apoyar/apoyar.html#donar">Donar</a></li><li><a href="apoyar/apoyar.html#voluntariado">Voluntariado</a></li><li><a href="programa/vinculacion.html">Contrata talento</a></li><li><a href="apoyar/campana-entre-amigos.html">Campaña «Entre amigos»</a></li><li><a href="noticias/index.html">Noticias</a></li></ul></div>
+    <div><h4>Síguenos</h4><ul><li><a href="https://www.facebook.com/impulsouniversitarioac/" target="_blank" rel="noopener">Facebook</a></li><li><a href="https://www.instagram.com/impulsouniversitario/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://tiktok.com/impulsouniversitarioac" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.linkedin.com/company/impulso-universitario-ac/" target="_blank" rel="noopener">LinkedIn</a></li></ul></div>
+  </div>
+  <div class="wordmark" aria-hidden="true">IMPULSO UNIVERSITARIO</div>
+  <div class="copy"><span>© 2026 Impulso Universitario A.C. · Mérida, Yucatán</span><span><a href="legal/privacidad.html">Aviso de privacidad</a> · Propuesta de rediseño</span></div>
+</footer>
+<a class="wm" href="https://wylen.com.mx/proyectos" target="_blank" rel="noopener"><img src="assets/img/marca/wylen.svg" alt="" width="22" height="22"><span>Made by <b>WYLEN</b></span></a>
+
+<script defer src="assets/vendor/three.min.js"></script><script defer src="assets/vendor/gsap.min.js"></script><script defer src="assets/vendor/ScrollTrigger.min.js"></script><script defer src="assets/vendor/SplitText.min.js"></script><script defer src="assets/vendor/CustomEase.min.js"></script><script defer src="assets/vendor/lenis.min.js"></script><script defer src="assets/js/core.js"></script><script defer src="assets/js/home.js"></script>
 </body>
 </html>

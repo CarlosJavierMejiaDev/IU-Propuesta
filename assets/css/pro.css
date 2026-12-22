@@ -1,0 +1,36 @@
+/* ---------- Capa de diseño: tipografía, etiquetas y trazo "camino" ----------
+   Se carga al final; no toca la estructura de base/home/pages. */
+:root{
+  --display:'Bricolage Grotesque','Hanken Grotesk',system-ui,sans-serif;
+  --mono:'Hanken Grotesk',system-ui,sans-serif;
+}
+h1,h2,h3{font-family:var(--display);font-weight:600;letter-spacing:-.028em;text-wrap:balance}
+p{text-wrap:pretty}
+.stat b,.chip b,.bx .big,.tl3 .yr,#pre .num{font-family:var(--display);font-weight:600;font-variant-numeric:tabular-nums}
+.mq .tk,.card-s .n,.spin .core,.values b,.sede .yr,.wordmark{font-family:var(--display);font-weight:800;font-stretch:75%}
+.wordmark{font-size:clamp(1.8rem,8.6vw,13rem)}
+
+/* etiquetas legibles, sin mayúsculas espaciadas */
+.eyebrow,.cap b,.chip small,.stat small,.bx small,.tabs button,.values div,.feat time,.row time,.feat .tagn,
+.card-s .tag,.jc li,.alianza .src,.tl3 .R .lbl,.cta p.m,.copy,.menu .g,footer h4,#curtain b,#pre .l1,#pre .l2,.hs .intro p.mono{
+  text-transform:none!important;letter-spacing:0!important}
+.eyebrow{font-size:.95rem;font-weight:600}
+.chip small,.stat small,.bx small,.tabs button,.cap b,footer h4,.menu .g{font-size:.86rem;font-weight:600}
+.feat time,.row time,.card-s .tag,.values div,.copy,.cta p.m,.alianza .src{font-size:.82rem}
+
+/* fuera los adornos de "radar" */
+.hud{display:none!important}
+
+/* el acento ya no es una palabra pintada: es un trazo */
+h1 em,h2 em,h3 em{color:inherit!important;text-decoration:underline;text-decoration-color:var(--amarillo);text-decoration-thickness:.07em;text-underline-offset:.13em}
+.t1 h1 em,.t3 h2 em{text-decoration:none;position:relative;display:inline-block}
+.t1 h1 em::after,.t3 h2 em::after{content:"";position:absolute;left:-.04em;right:-.12em;bottom:-.13em;height:.3em;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 30' preserveAspectRatio='none'%3E%3Cpath d='M4 22C60 10 130 6 196 10c34 2 52 9 38 14-12 4-20-4-6-11 16-8 42-9 68-7' fill='none' stroke='%23FFCE00' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E") center/100% 100% no-repeat;
+  animation:camino 1.4s 2.4s cubic-bezier(.6,0,.2,1) both}
+@keyframes camino{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+.t1 h1{line-height:1.04}
+@media(prefers-reduced-motion:reduce){.t1 h1 em::after,.t3 h2 em::after{animation:none}}
+/* la fuente variable cruza contornos al delinearse: relleno sólido tenue */
+.wordmark{-webkit-text-stroke:0;color:rgba(255,255,255,.12);transition:color .5s}
+.wordmark:hover{color:var(--amarillo)}
+.values div{font-size:0!important}.values b{margin:0}
