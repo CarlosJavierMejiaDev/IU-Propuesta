@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Ing. Carlos Javier Mejia: páginas web, apps y sistemas</title>
+<meta name="description" content="Landings, aplicaciones y sistemas a la medida desde Yucatán. WhatsApp 999 568 3248.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#F0F0ED;--tinta:#0A0A0A;--lima:#C6F23E;--coral:#FA8C64;--cielo:#BDE6FA;--salvia:#AAC2A8;--mar:#F4BE78}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--papel);color:var(--tinta);font:18px/1.5 'Bricolage Grotesque',system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:4px}
+h1,h2,h3{line-height:.96;letter-spacing:-.04em;font-weight:700}
+.ancho{width:min(1400px,100% - 40px);margin-inline:auto}
+
+/* carga */
+#carga{position:fixed;inset:0;z-index:20;background:var(--lima);display:none;place-items:center;transition:transform .8s cubic-bezier(.8,0,.2,1)}
+.js #carga{display:grid}
+#carga b{font-size:clamp(5rem,22vw,18rem);font-variant-numeric:tabular-nums;letter-spacing:-.06em}
+#carga.fuera{transform:translateY(-101%)}
+
+/* barra */
+nav{position:fixed;z-index:10;top:14px;left:50%;translate:-50% 0;width:min(1400px,100% - 28px);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 8px 8px 22px;border:1px solid #0a0a0a33;border-radius:99px;background:#f0f0edd9;backdrop-filter:blur(12px)}
+nav strong{font-size:1.05rem;letter-spacing:-.02em}
+.boton{display:inline-block;background:var(--tinta);color:var(--papel);padding:11px 22px;border-radius:99px;text-decoration:none;font-weight:600;font-size:1rem;transition:translate .25s,background .25s,color .25s}
+.boton:hover{background:var(--lima);color:var(--tinta)}
+
+/* portada */
+.portada{padding-top:130px}
+.titular{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px}
+h1{font-size:clamp(3rem,8.4vw,8rem)}
+#palabra{display:block;white-space:nowrap;min-height:1em}
+#palabra span{display:inline-block;white-space:pre;animation:letra .5s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes letra{from{opacity:0;transform:translateY(.5em) rotate(12deg)}}
+.titular p{max-width:34ch;font-size:clamp(1.05rem,1.6vw,1.35rem)}
+.mosaico{--n:12;display:grid;grid-template-columns:repeat(var(--n),1fr);margin-block:36px 0;border:1px solid #0a0a0a22}
+.f{aspect-ratio:1;background:var(--c,transparent);border-radius:var(--r,0);clip-path:var(--p,inset(0));transition:background .6s,border-radius .7s cubic-bezier(.7,0,.2,1),clip-path .7s,rotate .7s cubic-bezier(.3,1.6,.5,1),scale .4s}
+.f:hover{scale:.82}
+.gato{grid-column:6/span 2;grid-row:1/span 2;background:var(--coral);border-radius:50%;cursor:pointer;border:0;aspect-ratio:1;position:relative;z-index:1;transition:scale .3s cubic-bezier(.3,2,.5,1)}
+.gato:hover{scale:1.08}
+.gato:active{scale:.92}
+.gato svg{width:100%;height:100%;display:block}
+.parpado{transform-box:fill-box;transform-origin:center;animation:parpadeo 4.2s infinite}
+@keyframes parpadeo{0%,93%,100%{scale:1}96%{scale:1 .08}}
+
+/* trabajos */
+.negro{background:var(--tinta);color:var(--papel);padding-block:110px;margin-top:90px}
+h2{font-size:clamp(2.6rem,7vw,6.5rem)}
+.negro h2+p{max-width:44ch;margin-top:16px;color:#bdbdb8}
+.escena{perspective:1400px;margin-top:56px}
+.proyecto{display:block;text-decoration:none;transform-origin:50% 100%;will-change:transform}
+.pantalla{border-radius:18px;overflow:hidden;border:1px solid #ffffff33;background:#161616;position:relative}
+.pantalla img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;transition:scale .8s cubic-bezier(.2,.8,.2,1),filter .5s}
+.proyecto:hover img{scale:1.05;filter:brightness(1.15)}
+.ver{position:absolute;left:0;top:0;width:130px;height:130px;margin:-65px;border-radius:50%;background:var(--lima);color:var(--tinta);display:grid;place-items:center;font-weight:700;scale:0;transition:scale .35s cubic-bezier(.3,1.7,.5,1);pointer-events:none}
+.proyecto:hover .ver{scale:1}
+.pie-proyecto{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:22px}
+.pie-proyecto h3{font-size:clamp(1.6rem,3.4vw,2.8rem)}
+.pie-proyecto p{color:#bdbdb8}
+
+/* cintas */
+.cintas{background:var(--lima);padding-block:28px;overflow:hidden;rotate:-2deg;scale:1.03;margin-top:-30px;position:relative}
+.cinta{display:flex;white-space:nowrap;width:max-content;font-size:clamp(2.4rem,7vw,6rem);font-weight:800;letter-spacing:-.04em;line-height:1.1;will-change:transform}
+.cinta span{padding-right:.35em}
+.cinta span::after{content:'';display:inline-block;width:.5em;height:.5em;margin-left:.35em;border-radius:50%;background:var(--tinta)}
+.cinta+.cinta span::after{border-radius:0 50% 0 50%}
+
+/* servicios */
+.servicios{padding-block:120px}
+.servicios ul{list-style:none;margin-top:48px;border-top:1px solid #0a0a0a33}
+.servicios li{border-bottom:1px solid #0a0a0a33;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 32px;padding:34px 12px;background:linear-gradient(var(--c),var(--c)) bottom/100% 0 no-repeat;transition:background-size .45s cubic-bezier(.7,0,.2,1),padding .45s}
+.servicios li:hover{background-size:100% 100%;padding-inline:32px}
+.servicios h3{font-size:clamp(2rem,5vw,4.4rem);transition:font-stretch .45s}
+.servicios li:hover h3{font-stretch:75%}
+.servicios li p{max-width:36ch}
+
+/* contacto */
+.contacto{background:var(--coral);padding-block:110px 40px;text-align:center}
+.contacto h2{font-size:clamp(3rem,11vw,11rem)}
+.contacto .boton{margin-top:44px;font-size:clamp(1.2rem,3vw,2rem);padding:22px 44px}
+.contacto small{display:block;margin-top:80px;font-size:.9rem}
+
+@media(max-width:700px){
+  .mosaico{--n:6}
+  .gato{grid-column:3/span 2}
+  .f:nth-of-type(n+33){display:none}
+  nav strong{font-size:.9rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script>if(!matchMedia('(prefers-reduced-motion:reduce)').matches)document.documentElement.className='js'</script>
+</head>
+<body>
+<div id="carga" aria-hidden="true"><b>0</b></div>
+
+<nav>
+  <strong>Carlos Javier Mejia</strong>
+  <a class="boton" href="#trabajos">Ver trabajos</a>
+</nav>
+
+<header class="portada ancho">
+  <div class="titular">
+    <h1 aria-label="Hago páginas web, aplicaciones y sistemas">Hago tu<span id="palabra" aria-hidden="true">página web</span></h1>
+    <p>Soy ingeniero en desarrollo de software. Diseño y programo desde Yucatán, y aquí puedes ver lo que he hecho.</p>
+  </div>
+  <div class="mosaico" id="mosaico">
+    <button class="gato" id="gato" aria-label="Saludar al gatito y revolver las figuras">
+      <svg viewBox="0 0 200 200" aria-hidden="true">
+        <path d="M46 92 40 34l48 30zM154 92l6-58-48 30z" fill="#0A0A0A"/>
+        <ellipse cx="100" cy="114" rx="68" ry="56" fill="#0A0A0A"/>
+        <g class="parpado"><circle cx="74" cy="104" r="17" fill="#fff"/><circle cx="126" cy="104" r="17" fill="#fff"/></g>
+        <g class="parpado"><circle class="pupila" cx="74" cy="104" r="9" fill="#0A0A0A"/><circle class="pupila" cx="126" cy="104" r="9" fill="#0A0A0A"/></g>
+        <path d="M93 126h14l-7 8z" fill="#FA8C64"/>
+        <path d="M100 134q-5 12-17 6m17-6q5 12 17 6M56 130l-42-6M56 140l-40 8M144 130l42-6M144 140l40 8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>
+      </svg>
+    </button>
+  </div>
+</header>
+
+<main>
+<section class="negro" id="trabajos">
+  <div class="ancho">
+    <h2>Trabajos</h2>
+    <p>Entra a cada uno y muévete por el sitio completo.</p>
+    <div id="lista"></div>
+  </div>
+</section>
+
+<div class="cintas" aria-hidden="true">
+  <div class="cinta" data-v="-1"></div>
+  <div class="cinta" data-v="1"></div>
+</div>
+
+<section class="servicios ancho">
+  <h2>Qué puedo hacerte</h2>
+  <ul>
+    <li style="--c:var(--lima)"><h3>Páginas web</h3><p>Landings y sitios completos que se ven bien en celular y computadora.</p></li>
+    <li style="--c:var(--cielo)"><h3>Aplicaciones móviles</h3><p>Apps para que tus clientes o tu equipo trabajen desde el teléfono.</p></li>
+    <li style="--c:var(--mar)"><h3>Sistemas a la medida</h3><p>Inventarios, ventas, personal: hechos como trabaja tu negocio.</p></li>
+  </ul>
+</section>
+</main>
+
+<footer class="contacto">
+  <div class="ancho">
+    <h2>¿Hacemos la tuya?</h2>
+    <a class="boton" id="wa" href="https://wa.me/529995683248?text=Hola%20Ing.%20Carlos%2C%20vi%20su%20portafolio%20y%20me%20interesa%20una%20p%C3%A1gina." target="_blank" rel="noopener">WhatsApp 999 568 3248</a>
+    <small>Ing. Carlos Javier Mejia</small>
+  </div>
+</footer>
+
+<script>
+/* Para agregar un cliente: copia un bloque, cambia los datos y pon su captura en img/ */
+const trabajos = [
+  { nombre:'Impulso Universitario A.C.', nota:'Propuesta de rediseño de su sitio', url:'https://carlosjaviermejiadev.github.io/IU-Propuesta/', img:'img/impulso.png' },
+  { nombre:"Climas & Solar Abimerhi", nota:'Propuesta demo', url:'demos/abimerhi/index.html', img:'img/abimerhi.png' },
+  { nombre:"Clínica Dental Campestre", nota:'Propuesta demo', url:'demos/dental-campestre/index.html', img:'img/dental-campestre.png' },
+  { nombre:"Relucere", nota:'Propuesta demo', url:'demos/relucere/index.html', img:'img/relucere.png' },
+  { nombre:"Boomerang", nota:'Propuesta demo', url:'demos/boomerang/index.html', img:'img/boomerang.png' },
+  { nombre:"Hospital Veterinario del Mayab", nota:'Propuesta demo', url:'demos/vet-mayab/index.html', img:'img/vet-mayab.png' },
+];
+
+const quieto = !document.documentElement.classList.contains('js');
+const $ = s => document.querySelector(s);
+
+for (const t of trabajos) {
+  const d = document.createElement('div');
+  d.className = 'escena';
+  d.innerHTML = '<a class="proyecto"><div class="pantalla"><img alt=""><span class="ver">Abrir</span></div><div class="pie-proyecto"><h3></h3><p></p></div></a>';
+  d.querySelector('a').href = t.url;
+  d.querySelector('img').src = t.img;
+  d.querySelector('h3').textContent = t.nombre;
+  d.querySelector('p').textContent = t.nota;
+  d.querySelector('.pantalla').addEventListener('pointermove', e => {
+    const r = e.currentTarget.getBoundingClientRect(), v = d.querySelector('.ver');
+    v.style.translate = `${e.clientX - r.left}px ${e.clientY - r.top}px`;
+  });
+  $('#lista').append(d);
+}
+
+/* mosaico */
+const colores = ['var(--lima)','var(--salvia)','var(--cielo)','var(--coral)','var(--mar)','#E0F760','transparent'];
+const formas = [['0'],['50%'],['100% 0 0 0'],['0 100% 0 0'],['0 100% 0 100%'],['50% 50% 0 0'],['0','polygon(0 0,100% 0,0 100%)'],['0','polygon(50% 0,100% 50%,50% 100%,0 50%)']];
+const azar = a => a[Math.random() * a.length | 0];
+function vestir(f) {
+  const [r, p] = azar(formas);
+  f.style.setProperty('--c', azar(colores));
+  f.style.setProperty('--r', r);
+  f.style.setProperty('--p', p || 'inset(0)');
+  f.style.rotate = 90 * (Math.random() * 4 | 0) + 'deg';
+}
+const fichas = Array.from({ length: 32 }, () => {
+  const f = document.createElement('i');
+  f.className = 'f';
+  vestir(f);
+  f.addEventListener('pointerenter', () => vestir(f));
+  $('#mosaico').append(f);
+  return f;
+});
+const revolver = () => fichas.forEach((f, i) => setTimeout(vestir, quieto ? 0 : i * 18, f));
+$('#gato').addEventListener('click', revolver);
+if (!quieto) setInterval(() => { for (let i = 0; i < 3; i++) vestir(azar(fichas)); }, 1100);
+
+addEventListener('pointermove', e => {
+  const r = $('#gato').getBoundingClientRect();
+  const dx = e.clientX - r.left - r.width / 2, dy = e.clientY - r.top - r.height / 2;
+  const d = Math.hypot(dx, dy) || 1, k = Math.min(d / 20, 7);
+  document.querySelectorAll('.pupila').forEach(p => p.style.translate = `${dx / d * k}px ${dy / d * k}px`);
+});
+
+/* cintas */
+const textos = ['Páginas web,Aplicaciones,Sistemas', 'Diseño,Código,Animación'];
+const cintas = [...document.querySelectorAll('.cinta')];
+cintas.forEach((c, i) => c.innerHTML = textos[i].split(',').map(t => `<span>${t}</span>`).join('').repeat(4));
+
+if (!quieto) {
+  /* contador de carga */
+  let n = 0;
+  const paso = setInterval(() => {
+    n = Math.min(100, n + 4);
+    $('#carga b').textContent = n;
+    if (n === 100) { clearInterval(paso); $('#carga').classList.add('fuera'); }
+  }, 28);
+
+  /* palabra que se reescribe */
+  const palabras = ['página web', 'aplicación', 'sistema', 'landing'];
+  let k = 0;
+  setInterval(() => {
+    const el = $('#palabra');
+    el.textContent = '';
+    [...palabras[++k % palabras.length]].forEach((l, i) => {
+      const s = document.createElement('span');
+      s.textContent = l;
+      s.style.animationDelay = i * 40 + 'ms';
+      el.append(s);
+    });
+  }, 2600);
+
+  /* la pantalla se endereza y las cintas corren con el scroll */
+  let x = 0, ultimo = scrollY;
+  (function cuadro() {
+    const v = scrollY - ultimo;
+    ultimo = scrollY;
+    x += 1 + Math.abs(v) * .5;
+    cintas.forEach(c => {
+      const mitad = c.scrollWidth / 2, m = x % mitad;
+      c.style.transform = `translateX(${c.dataset.v < 0 ? -m : m - mitad}px)`;
+    });
+    document.querySelectorAll('.escena').forEach(e => {
+      const p = Math.max(0, Math.min(1, (e.getBoundingClientRect().top - innerHeight * .2) / (innerHeight * .8)));
+      e.firstChild.style.transform = `rotateX(${p * 32}deg) scale(${1 - p * .14})`;
+    });
+    requestAnimationFrame(cuadro);
+  })();
+}
+</script>
+</body>
+</html>
